@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">禁食守护</string>
+    <string name="guard_service_channel">禁食守护服务</string>
+    <string name="risk_warning_channel">禁食风险提醒</string>
+    <string name="permission_alert_channel">权限异常提醒</string>
+    <string name="service_interrupted_channel">服务中断提醒</string>
+    <string name="accessibility_service_label">禁食守护前台应用监听</string>
+    <string name="accessibility_service_description">仅监听当前打开的应用包名，用于在禁食期间及时显示风险提醒；不会读取页面内容、输入内容或聊天内容。</string>
+</resources>

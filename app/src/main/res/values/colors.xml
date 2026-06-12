@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green_primary">#FF4CAF50</color>
+    <color name="orange_secondary">#FFFF9800</color>
+    <color name="risk_red">#FFE53935</color>
+    <color name="fasting_blue">#FF3F51B5</color>
+    <color name="eating_amber">#FFFFC107</color>
+    <color name="gray_light">#FFF5F5F5</color>
+    <color name="gray_dark">#FF424242</color>
+</resources>
